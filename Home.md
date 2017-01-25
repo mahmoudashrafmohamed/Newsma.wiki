@@ -1,0 +1,1 @@
+#This is android app for knowing new News
